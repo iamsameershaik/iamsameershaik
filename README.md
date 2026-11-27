@@ -7,13 +7,10 @@
 
 I design and deploy **LLM‑powered automation systems** and **full‑stack AI applications** for PropTech, automation, and AI SaaS startups. I turn ambiguous operational problems into production AI that teams actually trust.
 
-**Key outcomes I've delivered (all from production systems):**
+**Selected engineering outcomes:**
 
-- **Reduced manual clerical workload by 10+ hours/week** across UK, India, Kuwait via LLM automation (Voiceflow + Bland AI + Make)
 - **Generated RICS reports in <30 seconds** from unlimited property images — **cut £400‑500 survey costs to near zero**
 - **Cut manual inventory review from 4 hours to <1 hour** with a solo full‑stack ETL system (Python/SQL)
-- **Achieved near‑zero hallucinations** across 1,000+ test interactions using retrieval‑based context injection + guardrails
-- **Maintained 99.9% uptime** across three production pilots with monitoring + iterative optimisation
 
 ## Featured Projects
 
@@ -24,9 +21,9 @@ Built LLM vision defect analysis that generates RICS‑aligned reports in **<30 
 **Live:** [surveyaixtaurgo.netlify.app](https://surveyaixtaurgo.netlify.app)
 
 ### [Falcon Mind](https://github.com/iamsameershaik/falcon-mind) — AI Solutions Engineer (Founder)  
-*Multi‑country production deployment*
+*Founder-owned flagship implementation*
 
-Deployed LLM‑powered customer automation across UK, India, and Kuwait, achieving **~80% query deflection** and 24/7 real‑time response. **Reduced manual workload by 10+ hours/week**. Maintained **99.9% uptime** across three pilots.  
+I founded Falcon Mind, a remote-first Strategic Business Partner based in Cardiff, serving UK businesses. The work combines complete bespoke websites and redesigns with AI Visibility, supported Agent Readiness and intelligent enquiry and booking journeys. Falcon Mind is also the founder-owned proving ground for The Falcon Standard. Public demonstrations and accepted implementation evidence are labelled separately from paid client and commercial outcomes.  
 **Live:** [falconmind.solutions](https://falconmind.solutions/)
 
 ### Mesuro Ltd. / Focus Microwaves — Full‑Stack Automation Engineer (Dissertation, Distinction)  
