@@ -20,11 +20,26 @@ I design and deploy **LLM‑powered automation systems** and **full‑stack AI a
 Built LLM vision defect analysis that generates RICS‑aligned reports in **<30 seconds** from unlimited photos. Proved AI defect analysis to four PropTech founders via live demo, earning direct product validation. Secured UK jurisdiction compliance by migrating Claude to AWS Bedrock (eu‑west‑2).  
 **Live:** [surveyaixtaurgo.netlify.app](https://surveyaixtaurgo.netlify.app)
 
-### [Falcon Mind](https://github.com/iamsameershaik/falcon-mind) — AI Solutions Engineer (Founder)  
-*Founder-owned flagship implementation*
+### Falcon Mind — Founder & AI Solutions Engineer
 
-I founded Falcon Mind, a remote-first Strategic Business Partner based in Cardiff, serving UK businesses. The work combines complete bespoke websites and redesigns with AI Visibility, supported Agent Readiness and intelligent enquiry and booking journeys. Falcon Mind is also the founder-owned proving ground for The Falcon Standard. Public demonstrations and accepted implementation evidence are labelled separately from paid client and commercial outcomes.  
-**Live:** [falconmind.solutions](https://falconmind.solutions/)
+**Founder-owned business and engineering implementation**
+
+Falcon Mind is a remote-first Strategic Business Partner based in Cardiff, United Kingdom, working with businesses internationally.
+
+The business combines strategic thinking, considered design and engineering precision across four core capabilities:
+
+- Digital Presence
+- Digital Visibility
+- AI & Automation
+- Customer Acquisition
+
+Falcon Mind also serves as the founder-owned engineering environment for The Falcon Standard, exploring AI discoverability, agent interoperability and emerging digital infrastructure.
+
+Portfolio concepts, technical demonstrations and implementation evidence are distinguished from paid client work and commercial outcomes.
+
+**Website:** [falconmind.solutions](https://falconmind.solutions)  
+**Business enquiries:** hello@falconmind.solutions  
+**Company profile:** [Crunchbase](https://www.crunchbase.com/organization/falcon-mind)
 
 ### Mesuro Ltd. / Focus Microwaves — Full‑Stack Automation Engineer (Dissertation, Distinction)  
 *Python · SQL · Grafana · Prometheus*
